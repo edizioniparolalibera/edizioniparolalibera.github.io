@@ -7,43 +7,66 @@
 <title>Edizioni Parola Libera</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#faf6eb;color:#273340;font:19px/1.7 Georgia,serif}
-.logos{display:flex;align-items:center;justify-content:center;gap:5%;background:white;padding:20px}
+body{margin:0;color:#263747;font:19px/1.7 Georgia,serif;background:linear-gradient(125deg,#f4d49b,#fffaf0 35%,#f6e3bb 70%,#e9b97c)}
+.logos{display:flex;align-items:center;justify-content:center;gap:5%;background:#fffdf6;padding:22px;border-top:8px solid #235c87}
 .logos img{width:36%;max-width:210px;height:auto}
-.star{color:#b58b3c;font-size:38px}
-header{text-align:center;background:#fff5dc;color:#132b47;border-bottom:3px solid #b58b3c}
+.star{color:#b58b3c;font-size:40px}
 .hero{display:block;width:100%;height:auto}
-h1{font-size:clamp(32px,6vw,58px);font-weight:normal;margin:20px 10px}
+header{text-align:center;background:linear-gradient(115deg,#f1c67e,#fff5dc,#edb77e)}
+h1{font-size:clamp(36px,7vw,70px);font-weight:normal;color:#194d7d;margin:20px 10px}
+h1 span{color:#a3482c}
 header p{margin:10px;padding:5px}
-nav{text-align:center;background:#f4e8cb;padding:18px;border-bottom:2px solid #b58b3c}
-nav a{color:#132b47;display:inline-block;margin:10px;font-weight:bold}
-main{max-width:1100px;margin:auto;padding:24px}
-section{margin:40px 0}
-h2,h3{color:#132b47;font-weight:normal}
-h2{border-bottom:2px solid #b58b3c}
-.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:24px}
-article{background:white;border:1px solid #b58b3c;padding:20px;text-align:center}
-article img{width:100%;max-width:240px;height:340px;object-fit:contain}
-a{color:#174d78}
-article a,.contacts a{display:inline-block;background:#132b47;color:white;padding:12px 20px;margin:5px;border-radius:4px}
-.contacts{background:#fffdf6;border:1px solid #b58b3c;padding:20px;text-align:center}
+.ribbon{height:28px;background:linear-gradient(165deg,#205c88 0 24%,transparent 25% 32%,#d9a340 33% 48%,transparent 49% 57%,#b45432 58% 75%,#e9b14c 76%);clip-path:polygon(0 20%,28% 0,53% 45%,80% 10%,100% 35%,100% 80%,72% 60%,48% 100%,20% 60%,0 90%)}
+nav{text-align:center;padding:22px;background:#f8e6bf}
+nav a{display:inline-block;padding:10px 18px;margin:5px;border-radius:24px;color:white;background:#205c88;text-decoration:none}
+nav a:nth-child(2){background:#984729}
+nav a:nth-child(3){background:#86551e}
+nav a:nth-child(4){background:#286b68}
+main{max-width:1200px;margin:auto;padding:24px}
+section{margin:42px 0;padding:28px;background:#fffaf0;border-top:5px solid #28648c;border-radius:0 24px 0 24px;box-shadow:0 8px 24px #79532120}
+section:nth-of-type(3){border-top-color:#b45432}
+h2,h3{color:#194d7d;font-weight:normal}
+h2{font-size:clamp(27px,4vw,40px);border-bottom:2px solid #c69b50;padding-bottom:12px}
+h2::after{content:" ✴";color:#b58b3c}
+.eyebrow{color:#984729;letter-spacing:2px;font-size:15px}
+.contacts{background:linear-gradient(135deg,#205c88,#194b72);color:white;text-align:center;border-top:5px solid #d5a044}
+.contacts h2{color:#ffe3a2}
+.contacts a{display:inline-block;background:#fff0cf;color:#194d7d;padding:12px 20px;margin:6px;border-radius:24px;text-decoration:none;font-weight:bold}
+.contacts a:nth-of-type(even){background:#f1d18b}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:25px}
+article{background:linear-gradient(150deg,#fffdf8,#f6dfb3);border:1px solid #c69b50;border-top:6px solid #205c88;border-radius:0 18px 0 18px;padding:22px;text-align:center;box-shadow:0 8px 18px #79532125}
+article:nth-child(3n+2){border-top-color:#b45432}
+article:nth-child(3n+3){border-top-color:#286b68}
+article img{width:100%;max-width:240px;height:340px;object-fit:contain;filter:drop-shadow(4px 6px 5px #70502040)}
+article a{display:inline-block;background:#205c88;color:white;padding:12px 20px;border:1px solid #cba35d;border-radius:24px;text-decoration:none}
+article:nth-child(3n+2) a{background:#984729}
+article:nth-child(3n+3) a{background:#286b68}
 details{text-align:left;margin:15px 0}
-summary{cursor:pointer}
-footer{background:#f4e8cb;color:#132b47;text-align:center;padding:25px;border-top:3px solid #b58b3c}
+summary{cursor:pointer;color:#194d7d}
+a:focus-visible{outline:3px solid #c58c36;outline-offset:4px}
+a:hover{text-decoration:underline}
+#progetti{background:linear-gradient(130deg,#fff5dc,#edc17b);border-top-color:#b45432}
+.world{background:#286b68;color:white;padding:28px;border-radius:0 22px;text-align:center;margin-top:28px}
+.world h2{color:#ffe3a2}
+footer{text-align:center;background:#194d7d;color:#fff4d6;padding:30px;border-top:8px solid #d9a340}
+@media(max-width:600px){main{padding:14px}section{padding:18px}article{padding:16px}nav a{padding:8px 13px}}
 </style>
 </head>
 <body>
 <div class="logos"><img src="LOGO_ORIZZONTI_DEL_PENSIERO_ISOLATO.png" alt="Orizzonti del Pensiero"><span class="star">&#10036;</span><img src="Screenshot%202026-10-06%20alle%2018.26.40%20copia.png" alt="Edizioni Parola Libera"></div>
 <header>
-<img class="hero" src="orizzonte.png" alt="Il cammino dell'uomo verso la conoscenza, la libertà e le culture del mondo">
-<h1>Edizioni Parola Libera</h1>
-<p>Libri per un tempo più umano</p>
+<img class="hero" src="orizzonte.png" alt="Il cammino dell'uomo verso la conoscenza e le culture del mondo">
+<h1>Edizioni <span>Parola Libera</span></h1>
+<p><em>Libri per un tempo più umano</em></p>
 <p>Poesia · Filosofia · Libertà del pensiero</p>
+<div class="ribbon"></div>
+<p>La parola non conosce frontiere.</p>
 </header>
 <nav><a href="#autore">Autore</a><a href="#contatti">Contatti</a><a href="#catalogo">Catalogo</a><a href="#missione">Missione</a><a href="#progetti">Progetti</a></nav>
 <main>
-<section id="autore"><h2>Giuseppe Alfonso Grassi</h2><h3>Poeta libero e saggista</h3><p>Un cammino esistenziale attraverso il mondo, la poesia e la ricerca del significato dell'essere umano. Edizioni Parola Libera è lo strumento attraverso cui questo cammino si apre alle culture del mondo.</p></section>
+<section id="autore"><p class="eyebrow">L'UOMO E IL CAMMINO</p><h2>Giuseppe Alfonso Grassi</h2><h3>Poeta libero e saggista</h3><p>Un cammino esistenziale attraverso il mondo, la poesia e la ricerca del significato dell'essere umano. Edizioni Parola Libera è lo strumento attraverso cui questo cammino si apre alle culture del mondo.</p></section>
 <section id="contatti" class="contacts">
+<p><em>Non confini, ma orizzonti.</em></p>
 <h2>Incontriamoci</h2><p>Contatti personali e collegamenti culturali</p>
 <a href="https://www.linkedin.com/in/pinog2001/">LinkedIn personale</a>
 <a href="https://www.facebook.com/profile.php?id=100011246704084">Facebook personale</a>
@@ -53,8 +76,9 @@ footer{background:#f4e8cb;color:#132b47;text-align:center;padding:25px;border-to
 <a href="https://www.instagram.com/edizioniparolalibera/">Instagram Edizioni Parola Libera</a>
 <a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi">Le mie opere su Amazon</a>
 </section>
+<div class="ribbon"></div>
 <section id="missione"><h2>La nostra missione</h2><p>Promuovere la poesia, la ricerca filosofica e la libertà del pensiero oltre ogni confine geografico, linguistico e culturale. La parola è un luogo d'incontro e di dialogo tra gli uomini e i popoli.</p></section>
-<section id="catalogo"><h2>Tra il Sacro e Cesare</h2><p>Collana I Saggi di Parola Libera</p><p>Sette volumi pubblicati e disponibili su Amazon.</p>
+<section id="catalogo"><p class="eyebrow">LA BIBLIOTECA DEL PENSIERO</p><h2>Tra il Sacro e Cesare</h2><h3>Collana I Saggi di Parola Libera</h3><p>Sette volumi. Un'unica ricerca.</p>
 <div class="books">
 <article><p>VOLUME I</p><img src="download.jpg" alt="Copertina Volume I"><h3>Potere, coscienza e ricerca del significato nell'uomo contemporaneo</h3><details><summary>Presentazione</summary><p>Potere, coscienza, fede e condizione umana nella società contemporanea.</p></details><a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Tra+il+Sacro+e+Cesare+Volume+I">Cerca su Amazon</a></article>
 <article><p>VOLUME II</p><img src="download-1.jpg" alt="Copertina Volume II"><h3>Intelligenza artificiale, uomo e senso</h3><details><summary>Presentazione</summary><p>La domanda di verità nell'epoca digitale.</p></details><a href="https://www.amazon.it/dp/B0HLXMFMDN">Scopri su Amazon</a></article>
@@ -64,7 +88,9 @@ footer{background:#f4e8cb;color:#132b47;text-align:center;padding:25px;border-to
 <article><p>VOLUME VI</p><img src="download-5.jpg" alt="Copertina Volume VI"><h3>Percorsi di libertà nell'era tecnologica</h3><details><summary>Presentazione</summary><p>La libertà dell'uomo nell'epoca tecnologica.</p></details><a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Percorsi+di+liberta">Cerca su Amazon</a></article>
 <article><p>VOLUME VII</p><img src="download-6.jpg" alt="Copertina Volume VII"><h3>Manifesto della Poesia Libera</h3><details><summary>Presentazione</summary><p>La poesia come espressione della libertà e dell'universalità della parola.</p></details><a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Manifesto+della+Poesia+Libera">Cerca su Amazon</a></article>
 </div></section>
-<section id="progetti"><h2>Orizzonti del Pensiero</h2><h3>Volume VIII — In preparazione</h3><h3>Io sono Chisciotte — Oltre il Mulino</h3><p>Un viaggio poetico, filosofico e pittorico attraverso il sogno e la libertà.</p><h2>Trenta lingue, un unico orizzonte</h2><p>Portare la poesia e il pensiero oltre ogni frontiera. Non un punto di arrivo, ma una tappa di un cammino aperto al mondo.</p></section>
+<div class="ribbon"></div>
+<section id="progetti"><p class="eyebrow">IL VIAGGIO CONTINUA</p><h2>Orizzonti del Pensiero</h2><h3>Volume VIII — In preparazione</h3><h3>Io sono Chisciotte — Oltre il Mulino</h3><p>Un viaggio poetico, filosofico e pittorico attraverso il sogno e la libertà.</p>
+<div class="world"><h2>Trenta lingue, un unico orizzonte</h2><p>Portare la poesia e il pensiero oltre ogni frontiera.</p><p><em>Non il limite del nostro sogno, ma una tappa del nostro cammino nel mondo.</em></p></div></section>
 </main>
 <footer><div class="star">&#10036;</div><p>Edizioni Parola Libera</p><p>Orizzonti del Pensiero</p><p>Accesso libero al catalogo</p><p>Pavia · Italia · © 2026</p></footer>
 </body>
