@@ -48,12 +48,24 @@ a:hover{text-decoration:underline}
 #progetti{background:linear-gradient(130deg,#fff5dc,#edc17b);border-top-color:#b45432}
 .world{background:#286b68;color:white;padding:28px;border-radius:0 22px;text-align:center;margin-top:28px}
 .world h2{color:#ffe3a2}
-footer{text-align:center;background:#194d7d;color:#fff4d6;padding:30px;border-top:8px solid #d9a340}
-@media(max-width:600px){main{padding:14px}section{padding:18px}article{padding:16px}nav a{padding:8px 13px}}
+footer{text-align:center;background:linear-gradient(125deg,#e9b55e,#fff8e8 35%,#fffaf0 65%,#edbc76);color:#194d7d;padding:30px 15px;border-top:10px solid #205c88}
+.chiusura{max-width:800px;margin:30px auto;padding:40px 20px;border:5px double #b58b3c;background:#fffaf0;text-align:center}
+.chiusura h2{border:0}
+.chiusura h2::after{content:none}
+.chiusura img{width:180px;max-width:65%;height:auto;margin:30px auto}
+.fregio{display:flex;align-items:center;justify-content:center;gap:15px;color:#b58b3c;font-size:36px;margin:15px auto}
+.fregio::before,.fregio::after{content:"";height:2px;background:#b58b3c;flex:1}
+@media(max-width:600px){main{padding:14px}section{padding:18px}article{padding:16px}nav a{padding:8px 13px}.chiusura{padding:25px 12px}}
 </style>
 </head>
 <body>
-<div class="logos"><img src="LOGO_ORIZZONTI_DEL_PENSIERO_ISOLATO.png" alt="Orizzonti del Pensiero"><span class="star">&#10036;</span><img src="Screenshot%202026-10-06%20alle%2018.26.40%20copia.png" alt="Edizioni Parola Libera"></div>
+
+<div class="logos">
+<img src="LOGO_ORIZZONTI_DEL_PENSIERO_ISOLATO.png" alt="Orizzonti del Pensiero">
+<span class="star">&#10036;</span>
+<img src="Screenshot%202026-10-06%20alle%2018.26.40%20copia.png" alt="Edizioni Parola Libera">
+</div>
+
 <header>
 <img class="hero" src="orizzonte.png" alt="Il cammino dell'uomo verso la conoscenza e le culture del mondo">
 <h1>Edizioni <span>Parola Libera</span></h1>
@@ -62,12 +74,28 @@ footer{text-align:center;background:#194d7d;color:#fff4d6;padding:30px;border-to
 <div class="ribbon"></div>
 <p>La parola non conosce frontiere.</p>
 </header>
-<nav><a href="#autore">Autore</a><a href="#contatti">Contatti</a><a href="#catalogo">Catalogo</a><a href="#missione">Missione</a><a href="#progetti">Progetti</a></nav>
+
+<nav>
+<a href="#autore">Autore</a>
+<a href="#contatti">Contatti</a>
+<a href="#catalogo">Catalogo</a>
+<a href="#missione">Missione</a>
+<a href="#progetti">Progetti</a>
+</nav>
+
 <main>
-<section id="autore"><p class="eyebrow">L'UOMO E IL CAMMINO</p><h2>Giuseppe Alfonso Grassi</h2><h3>Poeta libero e saggista</h3><p>Un cammino esistenziale attraverso il mondo, la poesia e la ricerca del significato dell'essere umano. Edizioni Parola Libera è lo strumento attraverso cui questo cammino si apre alle culture del mondo.</p></section>
+
+<section id="autore">
+<p class="eyebrow">L'UOMO E IL CAMMINO</p>
+<h2>Giuseppe Alfonso Grassi</h2>
+<h3>Poeta libero e saggista</h3>
+<p>Un cammino esistenziale attraverso il mondo, la poesia e la ricerca del significato dell'essere umano. Edizioni Parola Libera è lo strumento attraverso cui questo cammino si apre alle culture del mondo.</p>
+</section>
+
 <section id="contatti" class="contacts">
 <p><em>Non confini, ma orizzonti.</em></p>
-<h2>Incontriamoci</h2><p>Contatti personali e collegamenti culturali</p>
+<h2>Incontriamoci</h2>
+<p>Contatti personali e collegamenti culturali</p>
 <a href="https://www.linkedin.com/in/pinog2001/">LinkedIn personale</a>
 <a href="https://www.facebook.com/profile.php?id=100011246704084">Facebook personale</a>
 <a href="mailto:pinog2001@libero.it">Scrivimi una email</a>
@@ -76,28 +104,145 @@ footer{text-align:center;background:#194d7d;color:#fff4d6;padding:30px;border-to
 <a href="https://www.instagram.com/edizioniparolalibera/">Instagram Edizioni Parola Libera</a>
 <a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi">Le mie opere su Amazon</a>
 </section>
-<div class="ribbon"></div>
-<section id="missione"><h2>La nostra missione</h2><p>Promuovere la poesia, la ricerca filosofica e la libertà del pensiero oltre ogni confine geografico, linguistico e culturale. La parola è un luogo d'incontro e di dialogo tra gli uomini e i popoli.</p></section>
-<section id="catalogo"><p class="eyebrow">LA BIBLIOTECA DEL PENSIERO</p><h2>Tra il Sacro e Cesare</h2><h3>Collana I Saggi di Parola Libera</h3><p>Sette volumi. Un'unica ricerca.</p>
-<div class="books">
-<article><p>VOLUME I</p><img src="download.jpg" alt="Copertina Volume I"><h3>Potere, coscienza e ricerca del significato nell'uomo contemporaneo</h3><details><summary>Presentazione</summary><p>Potere, coscienza, fede e condizione umana nella società contemporanea.</p></details><a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Tra+il+Sacro+e+Cesare+Volume+I">Cerca su Amazon</a></article>
-<article><p>VOLUME II</p><img src="download-1.jpg" alt="Copertina Volume II"><h3>Intelligenza artificiale, uomo e senso</h3><details><summary>Presentazione</summary><p>La domanda di verità nell'epoca digitale.</p></details><a href="https://www.amazon.it/dp/B0HLXMFMDN">Scopri su Amazon</a></article>
-<article><p>VOLUME III</p><img src="download-2.jpg" alt="Copertina Volume III"><h3>Taccuino di lavoro I — Le domande</h3><details><summary>Presentazione</summary><p>La domanda come origine della ricerca e della conoscenza.</p></details><a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Taccuino+Le+domande">Cerca su Amazon</a></article>
-<article><p>VOLUME IV</p><img src="download-3.jpg" alt="Copertina Volume IV"><h3>Taccuino di lavoro II — La ricerca</h3><details><summary>Presentazione</summary><p>Fede, potere e libertà nel mondo contemporaneo.</p></details><a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Taccuino+La+ricerca">Cerca su Amazon</a></article>
-<article><p>VOLUME V</p><img src="download-4.jpg" alt="Copertina Volume V"><h3>Il laboratorio della ricerca</h3><details><summary>Presentazione</summary><p>Il pensiero come esperienza aperta e continua interrogazione della realtà.</p></details><a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Il+laboratorio+della+ricerca">Cerca su Amazon</a></article>
-<article><p>VOLUME VI</p><img src="download-5.jpg" alt="Copertina Volume VI"><h3>Percorsi di libertà nell'era tecnologica</h3><details><summary>Presentazione</summary><p>La libertà dell'uomo nell'epoca tecnologica.</p></details><a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Percorsi+di+liberta">Cerca su Amazon</a></article>
-<article><p>VOLUME VII</p><img src="download-6.jpg" alt="Copertina Volume VII"><h3>Manifesto della Poesia Libera</h3><details><summary>Presentazione</summary><p>La poesia come espressione della libertà e dell'universalità della parola.</p></details><a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Manifesto+della+Poesia+Libera">Cerca su Amazon</a></article>
-</div></section>
-<div class="ribbon"></div>
-<section id="progetti"><p class="eyebrow">IL VIAGGIO CONTINUA</p><h2>Orizzonti del Pensiero</h2><h3>Volume VIII — In preparazione</h3><h3>Io sono Chisciotte — Oltre il Mulino</h3><p>Un viaggio poetico, filosofico e pittorico attraverso il sogno e la libertà.</p>
-<div class="world"><h2>Trenta lingue, un unico orizzonte</h2><p>Portare la poesia e il pensiero oltre ogni frontiera.</p><p><em>Non il limite del nostro sogno, ma una tappa del nostro cammino nel mondo.</em></p></div></section>
-</main>
-<footer><div class="star">&#10036;</div><p>Edizioni Parola Libera</p><p>Orizzonti del Pensiero</p><p>Accesso libero al catalogo</p><p>Pavia · Italia · © 2026</p></footer>
-</body>
 
-<p>Accesso libero al catalogo</p>
+<div class="ribbon"></div>
+
+<section id="missione">
+<h2>La nostra missione</h2>
+<p>Promuovere la poesia, la ricerca filosofica e la libertà del pensiero oltre ogni confine geografico, linguistico e culturale. La parola è un luogo d'incontro e di dialogo tra gli uomini e i popoli.</p>
+</section>
+
+<section id="catalogo">
+<p class="eyebrow">LA BIBLIOTECA DEL PENSIERO</p>
+<h2>Tra il Sacro e Cesare</h2>
+<h3>Collana I Saggi di Parola Libera</h3>
+<p>Sette volumi. Un'unica ricerca.</p>
+
+<div class="books">
+
+<article>
+<p>VOLUME I</p>
+<img src="download.jpg" alt="Copertina Volume I">
+<h3>Potere, coscienza e ricerca del significato nell'uomo contemporaneo</h3>
+<details><summary>Presentazione</summary><p>Potere, coscienza, fede e condizione umana nella società contemporanea.</p></details>
+<a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Tra+il+Sacro+e+Cesare+Volume+I">Cerca su Amazon</a>
+</article>
+
+<article>
+<p>VOLUME II</p>
+<img src="download-1.jpg" alt="Copertina Volume II">
+<h3>Intelligenza artificiale, uomo e senso</h3>
+<details><summary>Presentazione</summary><p>La domanda di verità nell'epoca digitale.</p></details>
+<a href="https://www.amazon.it/dp/B0HLXMFMDN">Scopri su Amazon</a>
+</article>
+
+<article>
+<p>VOLUME III</p>
+<img src="download-2.jpg" alt="Copertina Volume III">
+<h3>Taccuino di lavoro I — Le domande</h3>
+<details><summary>Presentazione</summary><p>La domanda come origine della ricerca e della conoscenza.</p></details>
+<a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Taccuino+Le+domande">Cerca su Amazon</a>
+</article>
+
+<article>
+<p>VOLUME IV</p>
+<img src="download-3.jpg" alt="Copertina Volume IV">
+<h3>Taccuino di lavoro II — La ricerca</h3>
+<details><summary>Presentazione</summary><p>Fede, potere e libertà nel mondo contemporaneo.</p></details>
+<a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Taccuino+La+ricerca">Cerca su Amazon</a>
+</article>
+
+<article>
+<p>VOLUME V</p>
+<img src="download-4.jpg" alt="Copertina Volume V">
+<h3>Il laboratorio della ricerca</h3>
+<details><summary>Presentazione</summary><p>Il pensiero come esperienza aperta e continua interrogazione della realtà.</p></details>
+<a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Il+laboratorio+della+ricerca">Cerca su Amazon</a>
+</article>
+
+<article>
+<p>VOLUME VI</p>
+<img src="download-5.jpg" alt="Copertina Volume VI">
+<h3>Percorsi di libertà nell'era tecnologica</h3>
+<details><summary>Presentazione</summary><p>La libertà dell'uomo nell'epoca tecnologica.</p></details>
+<a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Percorsi+di+liberta">Cerca su Amazon</a>
+</article>
+
+<article>
+<p>VOLUME VII</p>
+<img src="download-6.jpg" alt="Copertina Volume VII">
+<h3>Manifesto della Poesia Libera</h3>
+<details><summary>Presentazione</summary><p>La poesia come espressione della libertà e dell'universalità della parola.</p></details>
+<a href="https://www.amazon.it/s?k=Giuseppe+Alfonso+Grassi+Manifesto+della+Poesia+Libera">Cerca su Amazon</a>
+</article>
+
+</div>
+</section>
+
+<div class="ribbon"></div>
+
+<section id="progetti">
+<p class="eyebrow">IL VIAGGIO CONTINUA</p>
+<h2>Orizzonti del Pensiero</h2>
+<h3>Volume VIII — In preparazione</h3>
+<h3>Io sono Chisciotte — Oltre il Mulino</h3>
+<p>Un viaggio poetico, filosofico e pittorico attraverso il sogno e la libertà.</p>
+
+<div class="world">
+<h2>Trenta lingue, un unico orizzonte</h2>
+<p>Portare la poesia e il pensiero oltre ogni frontiera.</p>
+<p><em>Non il limite del nostro sogno, ma una tappa del nostro cammino nel mondo.</em></p>
+</div>
+
+</section>
+</main>
+
+<footer>
+
+<div class="ribbon"></div>
+
+<div class="chiusura">
+
+<div class="fregio">&#10036;</div>
+
+<h2>EDIZIONI PAROLA LIBERA</h2>
+
+<p style="color:#a77b2f;font-size:24px">Orizzonti del Pensiero</p>
+
+<div style="height:4px;background:linear-gradient(90deg,#205c88,#d9a340,#b45432);margin:30px auto;width:70%"></div>
+
+<p style="font-size:23px;color:#263747">
+Un libro termina.<br>
+Una domanda continua a camminare.
+</p>
+
+<p style="font-size:23px;color:#263747">
+Dalle parole al confronto,<br>
+dalle immagini alla coscienza,<br>
+ogni incontro può aprire un nuovo orizzonte.
+</p>
+
+<p style="font-size:27px;color:#a3482c">
+<em>La ricerca continua.</em>
+</p>
+
+<img src="Screenshot%202026-10-06%20alle%2018.26.40%20copia.png" alt="Logo originale Edizioni Parola Libera">
+
+<p>Pavia · 2026</p>
+
+<p style="letter-spacing:6px">ITALIA</p>
+
+<div class="fregio">&#10036;</div>
+
+</div>
+
+<div class="ribbon"></div>
+
+<p><a href="#catalogo" style="color:#194d7d">Accesso libero al catalogo</a></p>
+
 <p>© 2026 Edizioni Parola Libera</p>
 
 </footer>
+
 </body>
 </html>
